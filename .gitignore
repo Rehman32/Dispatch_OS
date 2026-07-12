@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+.env
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Databases
+.postgres/
+*.db
+*.sqlite3
+
+# Environment/Secrets (Strictly keep these out of git)
+.env
+.env.local
+.env.*.local
+*.pem
+
+# IDEs and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Project-specific artifacts
+# Data generated on Kaggle or via scripts should generally not be 
+# committed if large, but synthetic test docs are an exception
+# Only keep the synthetic docs specifically needed for the repo:
+data/synthetic_docs/*
+!data/synthetic_docs/README.md
+
+# Build and logs
+build/
+dist/
+*.log
